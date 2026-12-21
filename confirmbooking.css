@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Jura:wght@400;700&display=swap');
+
+body {
+    background-color: #555555;
+    font-family: 'Jura', sans-serif;
+    overflow-x: hidden;
+}
+
+/* Header part */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background-color: #444444;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+}
+header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+header .logo .logo-text{
+    color: #FFFFFF;
+}
+header .logo .logo-highlight{
+    color: #FF8000;
+}
+header .home-button {
+    position: absolute;
+    left: 1rem;
+    color: #FF8000;
+}
+
+#booking-details {
+    max-width: 500px;
+    margin: 70px auto 10px auto;
+    background-color: #FF8000;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Booking form container */
+.booking-form {
+    max-width: 500px;
+    margin: 5px auto;
+    background-color: #FF8000;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+/* Row styles */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;  /* Smaller gap between inputs */
+    margin-bottom: 15px;  /* Reduced gap between rows */
+    justify-content: center;
+}
+
+.row label {
+    width: 100%;
+    margin-bottom: 1px;  /* Reduced margin below labels */
+    font-weight: bold;
+}
+
+.row input {
+    width: 95%;  /* Make inputs take 48% width within their row */
+    padding: 5px;
+    margin-bottom: 5px;  /* Reduced bottom margin between inputs */
+    border: 1px solid #555555;
+    border-radius: 20px;
+    font-size: 16px;
+}
+
+.rent-equipment {
+    margin-top: 0px;
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Adds space between the label and checkbox */
+}
+
+.rent-equipment label {
+    font-size: 16px;
+    font-weight: bold;
+    color: black; /* Matches the form's text color */
+}
+
+/* Buttons */
+button {
+    background-color: #000000;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 20px;
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+    text-align: center;
+
+}
+
+button:hover {
+    background-color: #444444;
+}
+
+/* Placeholder font styling. */
+input::placeholder {
+    font-family: 'Jura', sans-serif;
+    font-weight: 400;
+}

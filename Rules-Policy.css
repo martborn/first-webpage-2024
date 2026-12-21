@@ -1,0 +1,185 @@
+* {
+    box-sizing: border-box;
+}
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background-color: #444444;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+body {
+    margin: 0;
+    font-family: Jura, sans-serif;
+    background-color: #555555;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+header .logo .logo-text{
+    color: #FFFFFF;
+}
+header .logo .logo-highlight{
+    color: #FF8000;
+}
+header .home-button {
+    position: absolute;
+    left: 1rem;
+    color: #FF8000;
+}
+header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+header .logo .logo-text{
+    color: #FFFFFF;
+}
+header .logo .logo-highlight{
+    color: #FF8000;
+}
+header .home-button {
+    position: absolute;
+    left: 1rem;
+    color: #FF8000;
+}
+
+.box-rules, .box-policy {
+    width: 48%;
+}
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    gap: 20px;
+}
+
+.rules, .policy {
+    background-color: rgb(204, 204, 204);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    color: rgb(0, 0, 0);
+}
+
+.header-segments {
+    text-align: center;
+    margin: 0 auto 15px;
+    font-size: 1.5rem;
+    color: #ffffff;
+    text-decoration: underline;
+    text-underline-offset: 10px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.return-button {
+    padding: 10px 30px;
+    font-size: 1rem;
+    font-family: 'Jura', sans-serif;
+    color: #ffffff;
+    background-color: #FF8000;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    transition: background-color 0.15s,
+            color 0.15s,
+            opacity 0.15s;
+}
+
+.return-button:hover {
+    background-color: rgb(235, 122, 9);
+    color: rgb(245, 245, 245);
+}
+
+.return-button:active{
+        opacity: 0.8;
+        transition: 0.15s;
+}
+.name {
+    font-family: "Jura";
+    font-weight: bold;
+    font-size: 40px;
+    padding-left: 0px;
+    text-align: center;
+}
+.orange {
+    color: #FF8000;
+}
+
+@media (max-width: 768px) {
+    .header-segments {
+        font-size: 1.2rem;
+    }
+    .container {
+        flex-wrap: wrap;
+    }
+
+    .box-rules, .box-policy {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .return-button {
+        margin-bottom: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header-segments {
+        font-size: 1rem;
+    }
+
+    .rules, .policy {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .rules, .policy {
+        padding-right: 15px;
+    }
+
+    .return-button {
+        margin-top: 40px;
+        margin-bottom: 40px
+    }
+
+}
+
+.rules p, .policy p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .rules, .policy {
+        padding-right: 15px;
+    }
+
+    .return-button {
+        margin-top: 10px;
+        margin-bottom: 40px;
+    }
+}

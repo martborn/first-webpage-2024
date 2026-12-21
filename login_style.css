@@ -1,0 +1,179 @@
+
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body{
+	font-family: 'Jura', sans-serif;
+	display: flex;
+	justify-content: center;
+	min-height: 100vh;
+	background: #555555;
+}
+/* Header part */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background-color: #444444;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+
+}
+header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+header .logo .logo-text{
+    color: #FFFFFF;
+}
+header .logo .logo-highlight{
+    color: #FF8000;
+}
+header .home-button {
+    position: absolute;
+    left: 1rem;
+    color: #FF8000;
+}
+
+.homebtn {
+    position: absolute;
+    left: 20px; / Keeps it on the far left /
+}
+
+.wrapper {
+	width: 600px;
+	background: transparent;
+	color: #fff;
+	border-radius: 10px;
+	padding: 30px;
+}
+.rent{
+	color: white;
+}
+.sport{
+	color: #ff8000
+}
+/* "Log in to your acount." */
+.wrapper h1 {
+	font-size: 40px;
+	text-align: center;
+	padding: 20px;
+	margin-top: 40px;
+}
+/* "You can also use:" */
+.option{
+	font-size: 20px;
+	color: white;
+	text-align: center;
+	padding: 20px;
+}
+/* Image style*/
+.container{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 20px;
+	background-color: #555555;
+}
+.image{
+	width: 70px;
+	height: 70px;
+	object-fit: cover;
+	background-color: #555555;
+}
+.imgbtn{
+	border-color: #555555;
+	background-color: #555555;
+}
+/* "OR" */
+.or {
+	text-align: center;
+	font-size: 24px;
+	color: white;
+}
+/* Input boxes */
+.input-box{
+	width: 100%;
+	height: 50px;
+	margin: 30px 0;
+}
+.input-box input{
+	width: 100%;
+	height: 100%;
+	background: transparent;
+	outline: none;
+	border: 2px solid rgba(255, 255, 255, .2);
+	border-radius: 40px;
+	font-size: 16px;
+	color: #aaa;
+	padding: 20px 45px 20px 20px;
+}
+.input-box input::placeholder {
+	color: #aaa;
+}
+.input-box i {
+	position: absolute;
+	right: 20px;
+	top: 50%;
+	transform: translateY(-50%);
+	font-size: 20px;
+}
+/* Forgot password link */
+.remember-forgot{
+	display: flex;
+	justify-content: space-between;
+	font-size: 15px;
+	margin: 15px 0 15px
+}
+/* Remember me checkbox */
+.remember-forgot label input{
+	accent-color: #fff;
+	margin-right: 3px;
+}
+/* Forgot password link + hover action*/
+.remember-forgot a {
+	color: #fff;
+	text-decoration: none;
+}
+.remember-forgot a:hover {
+	text-decoration: underline;
+}
+/* Log in button + hover action*/
+.btn {
+	width: 100%;
+	height: 45px;
+	background: #ff8000;
+	border: none;
+	outline: none;
+	border-radius: 40px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+	cursor: pointer;
+	font-size: 16px;
+	color: #333;
+	font-weight: 600;
+}
+.btn:hover{
+	background-color: #FC9E40;
+}
+/* Link to register page + action */
+.register-link {
+	font-size: 15px;
+	text-align: center;
+	margin: 20px 0 15px;
+}
+.register-link p a {
+	color: #fff;
+	text-decoration: none;
+	font-weight: 600;
+}
+.register-link p a:hover {
+	text-decoration: underline;
+}

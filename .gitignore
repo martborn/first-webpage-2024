@@ -1,0 +1,9 @@
+# Local Firebase configuration (see firebase-config.example.js)
+firebase-config.js
+
+# Images are not distributed with the repository (third-party licenses)
+images/
+pictures_for_main_page/
+
+# IDE
+.idea/

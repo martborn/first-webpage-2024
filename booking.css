@@ -1,0 +1,210 @@
+@import url('https://fonts.googleapis.com/css2?family=Jura:wght@400;700&display=swap');
+
+body {
+    background-color: #555555;
+    font-family: 'Jura', sans-serif;
+    overflow-x: hidden;
+}
+
+/* Header part. */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background-color: #444444;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+
+}
+header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+header .logo .logo-text{
+    color: #FFFFFF;
+}
+header .logo .logo-highlight{
+    color: #FF8000;
+}
+header .home-button {
+    position: absolute;
+    left: 1rem;
+    color: #FF8000;
+}
+
+.book-a-time {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #ffffff;
+    font-family: 'Jura', sans-serif;
+    margin-top: 90px;
+}
+
+.specifics {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #ffffff;
+    font-family: 'Jura', sans-serif;
+    margin-top: 15px;
+}
+
+/* Buttons container */
+.button-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+/* Button styling */
+.stadium-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 0.5rem 1rem;
+    margin: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    background-color: #FF8000;
+    color: #111111;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    flex: 1 0 45%;
+    text-align: center;
+    font-family: 'Jura', sans-serif;
+}
+
+/* Image size for <img> tags inside the button */
+button.stadium-button img.button-icon {
+    width: 20px;
+    height: 20px;
+}
+
+/* Hover effect for buttons */
+.stadium-button:hover {
+    background-color: #FFFFFF;
+}
+
+/* Active button color */
+.stadium-button.active {
+    background-color: #FFFFFF;
+}
+
+/* CALENDAR */
+.calendar-container, .badminton-one-container, .badminton-two-container {
+    display: none;
+    margin-top: 1rem;
+    text-align: center;
+    color: #FFFFFF;
+    font-family: 'Jura', sans-serif;
+}
+
+input[type="date"] {
+    padding: 0.5rem;
+    font-size: 1rem;
+    background-color: #FFFFFF;
+    color: #000000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Jura', sans-serif;
+}
+
+input[type="date"]:hover {
+    background-color: #FFFFFF;
+}
+
+/* Time Slots Styling */
+.time-slots {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.time-slot {
+    padding: 0.75rem 2rem;
+    margin: 0.5rem;
+    background-color: #FF8000;
+    color: #000000;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-align: center;
+    font-weight: bold;
+    font-family: 'Jura', sans-serif;
+}
+
+/* Selected time slot */
+.time-slot.selected {
+    background-color: #FFFFFF;
+    color: #000000;
+}
+
+/* Hover effect for time slots */
+.time-slot:hover {
+    background-color: #FFFFFF;
+}
+
+/* Style for the disabled time slot buttons */
+.time-slot.disabled {
+    background-color: red;
+    color: black;
+    cursor: not-allowed;     /* Make the cursor look like it's not clickable */
+}
+
+/* Style for booked time slot buttons */
+.time-slot.booked {
+    background-color: red;
+    color: black;   /* Optional: set border for booked buttons */
+    cursor: not-allowed;      /* Cursor for booked buttons */
+}
+
+/* Confirm and Cancel buttons */
+button.confirm-button {
+    padding: 0.5rem 1rem;
+    margin: 1rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    background-color: #FF8000;
+    color: #000000;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    display: none;
+    margin-top: 30px;
+    font-family: 'Jura', sans-serif;
+}
+
+button.cancel-button {
+    padding: 0.5rem 1rem;
+    margin: 1rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    background-color: #444444;
+    color: #000000;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    display: none;
+    margin-top: 30px;
+    font-family: 'Jura', sans-serif;
+}
+
+/* Hover effect for buttons. */
+button.confirm-button:hover, button.cancel-button:hover {
+    background-color: #FFFFFF;
+}

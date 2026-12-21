@@ -1,0 +1,626 @@
+    body {
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+    .btn-icon {
+        border: none;
+        cursor: pointer;
+        background: none;
+        padding: 0;
+        display: inline-flex;
+        width: 30px;
+        height: 30px;
+        border-radius: 100%;
+        margin-left: 10px;
+    }
+    .fas-fa-user {
+        border: none;
+        cursor: pointer;
+        background: none;
+        padding: 0;
+        display: inline-flex;
+        width: 30px;
+        height: 30px;
+        border-radius: 100%;
+    }
+    .booking-button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-family: 'Jura', sans-serif;
+    color: #ffffff;
+    background-color: #FF8000;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    transition: background-color 0.15s,
+            color 0.15s,
+            opacity 0.15s;
+    }
+    .booking-button:hover {
+        opacity: 0.8;
+    }
+    .booking-button:active {
+        opacity: 0.4;
+    }
+    .register-button {
+        background-color: rgb(235, 122, 9);
+        color: rgb(245, 245, 245);
+        border: none;
+        padding-left: 16px;
+        padding-right: 16px;
+        padding-bottom: 8px;
+        padding-top: 8px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: opacity 0.15s;
+        box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+        margin-left: 15px;
+        margin-right: 15px;
+        }
+
+        .register-button:hover {
+        opacity: 0.8;
+        }
+
+        .register-button:active {
+        opacity: 0.5;
+        }
+
+        .sign-in {
+        background-color: rgb(227, 227, 227);
+        color:  rgb(30, 30, 30);
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background-color 0.15s,
+            color 0.15s,
+            opacity 0.15s;
+        box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+        padding-left: 16px;
+        padding-right: 16px;
+        padding-bottom: 8px;
+        padding-top: 8px;
+        margin-left: 15px;
+        margin-right: 0%;
+        }
+
+        .sign-in:hover {
+        background-color: rgb(235, 122, 9);
+        color: rgb(245, 245, 245);
+        }
+
+        .sign-in:active{
+        opacity: 0.8;
+        transition: 0.15s;
+        }
+
+        .feedback-button,
+        .usage-policies-button {
+        cursor: pointer;
+        border: none;
+        background-color: transparent;
+        color:  rgb(30, 30, 30);
+        font-size: 16px;
+        margin-left: 10px;
+        }
+
+        .feedback-button:hover,
+        .usage-policies-button:hover {
+            opacity: 0.8
+        }
+
+    /* Base Styling */
+    .text-title {
+        font-family: "Jura";
+        font-weight: bold;
+        font-size: 40px;
+        line-height: 20px;
+    }
+
+    .text {
+        font-family: "Jura";
+        line-height: 25px;
+        max-width: 90%;
+    }
+
+    /* Name Styling */
+    .name {
+        font-family: "Jura";
+        font-weight: bold;
+        font-size: 32px;
+        display: inline-block;
+        padding-left: 20px;
+    }
+
+    .orange {
+        color: rgb(235, 122, 9);
+    }
+    .orange-line {
+        background-color: rgb(235, 122, 9);
+        width: 100%;
+        height: 0.5vw;
+    }
+
+    .main-bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: rgb(217, 217, 217);
+        height: 96px;
+        width: 100%;
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+
+    .register-button, .sign-in, .feedback-button, .usage-policies-button {
+        padding: 8px 12px;
+        font-size: 12px;
+        white-space: nowrap;
+        max-width: 150px;
+        text-align: center;
+    }
+
+    .sign-in:hover, .register-button:hover {
+        opacity: 0.8;
+    }
+
+    .main-logo-box {
+        position: relative;
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        overflow: hidden;
+        font-weight: bold;
+    }
+
+    .main2-page-picture {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        filter: brightness(50%);
+        z-index: 1;
+    }
+
+    .main-logo, .text-under-main-logo {
+        position: relative;
+        color: white;
+        font-family: "Jura", sans-serif;
+        z-index: 2;
+    }
+
+    .main-logo {
+        font-size: 6vw; /* Scales with screen width */
+        margin-top: -200px;
+    }
+
+    .text-under-main-logo {
+        font-size: 2vw; /* Scales with screen width  */
+    }
+
+    /* Animation Section */
+    .animation_picture_one {
+        border-radius: 30px;
+        width: 100%;
+        height: 18vw;
+        margin: 20px auto;
+    }
+
+/* About Us Section */
+.about-us {
+    background-color: rgb(217, 217, 217);
+    width: 80%;
+    margin: 20px auto;
+    border-radius: 30px;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.text-about-us {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    line-height: 1.4;
+    font-family: "Jura", sans-serif;
+}
+
+.text-about-us .orange {
+    color: orange;
+}
+
+.icons-about-us {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding-top: 20px;
+}
+
+.icon-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 250px;
+    text-align: center;
+}
+
+.icon {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 15px;
+}
+.label {
+    font-size: 20px;
+    font-weight: bold;
+    font-family: "Jura", sans-serif;
+    margin-bottom: 10px;
+}
+
+
+.description {
+    font-size: 20px;
+    line-height: 1.6;
+    font-family: "Jura", sans-serif;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+}
+
+    /* Part Sections */
+    .part-number-one, .part-number-two {
+        display: flex;
+        flex-wrap: wrap; /* Allows wrapping on smaller screens */
+        align-items: center;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        gap: 20px;
+    }
+
+    .text-part, .text-part-two {
+        flex: 1 1 50%;
+        text-align: center; /* Center text for smaller devices */
+        max-width: 90%; /* Adjust for readability */
+        margin: 0 auto;
+    }
+
+    .part-number-two {
+        background-color: rgb(175, 175, 175);
+    }
+
+    .image-block-one, .image-block-two {
+        flex: 1 1 50%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .image-part-one, .image-part-two {
+        border-radius: 20px;
+        width: 90%; /* Fit within container */
+        height: auto; /* Maintain aspect ratio */
+    }
+
+    /* Contact Section */
+    .contact-block {
+    display: flex;
+    flex-wrap: wrap; /* Allow wrapping of columns */
+    justify-content: center;
+    gap: 10px; /* Control the space between columns */
+    padding: 20px;
+    background-color: white;
+}
+
+.contact-column {
+    width: 200px; /* Set a fixed width for each column */
+    text-align: center; /* Center text for smaller screens */
+    line-height: 1.5;
+    font-size: 1rem;
+}
+
+    /* Copy-right Section */
+    .copy-right-block {
+        background-color: rgb(29, 29, 29);
+        text-align: center;
+        padding: 20px;
+        font-size: 1rem;
+        font-family: "Jura";
+        color: white;
+        font-weight: bold;
+    }
+
+    /* Media Queries */
+    @media (max-width: 768px) {
+        .about-us {
+            width: 60%;
+        }
+
+        .icons-about-us {
+            flex-direction: column;
+            gap: 40px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .icon-column {
+            width: 80%;
+            max-width: 300px;
+        }
+
+        .icon {
+            width: 60px;
+            height: 60px;
+        }
+
+        .label {
+            font-size: 18px;
+        }
+
+        .description {
+            font-size: 12px;
+        }
+        .main-logo {
+            font-size: 50px; /* Smaller font size */
+        }
+
+        .text-title {
+            font-size: 30px; /* Adjust heading font size */
+        }
+
+        .animation_picture_one {
+            width: 100%; /* Take full width */
+        }
+
+        .text-part, .text-part-two {
+            text-align: center; /* Center text */
+        }
+
+        .part-number-one, .part-number-two {
+            flex-direction: column; /* Stack text and image vertically */
+        }
+
+        .contact-column {
+            text-align: center; /* Center text */
+        }
+
+        .main-bar {
+            flex-direction: column; /* Stack title and buttons vertically */
+            align-items: center; /* Center align content */
+            height: auto; /* Allow the height to adjust automatically */
+            padding: 10px 20px; /* Add padding */
+        }
+
+        .name {
+            font-size: 36px; /* Adjust title font size */
+            padding-left: 0; /* Remove left padding */
+            text-align: center; /* Center the title */
+        }
+
+        .main-bar > div {
+            display: flex; /* Flex layout for buttons */
+            flex-wrap: wrap; /* Allow wrapping */
+            justify-content: center; /* Center align buttons */
+        }
+        .buttons-container {
+            justify-content: center; /* Center align the buttons */
+            gap: 10px; /* Adjust spacing for smaller screens */
+        }
+
+        .register-button, .sign-in, .feedback-button, .usage-policies-button {
+            padding: 6px 10px;
+            font-size: 12px;
+            max-width: 120px;
+        }
+
+    .part-number-one, .part-number-two {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        padding: 10px;
+        gap: 20px;
+    }
+
+    .text-part, .text-part-two {
+        flex: 1 1 50%;
+        text-align: center;
+        max-width: 90%;
+        margin: 0 auto;
+    }
+
+    .part-number-one {
+        background-color: rgb(226, 226, 226);
+    }
+
+    .part-number-two {
+        background-color: rgb(175, 175, 175);
+    }
+
+    .image-block-one, .image-block-two {
+        flex: 1 1 50%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .image-part-one, .image-part-two {
+        border-radius: 20px;
+        width: 90%;
+        height: auto;
+    }
+    .fas-fa-user, .btn-icon {
+        justify-content: center;
+        align-items: center;
+    }
+
+    }
+
+    @media (max-width: 480px) {
+        .fas-fa-user, .btn-icon {
+            justify-content: center;
+        }
+        .register-button, .sign-in {
+            font-size: 12px;
+        }
+
+        .main-bar {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .main-logo {
+            font-size: 40px;
+        }
+
+        .text-title {
+            font-size: 25px;
+        }
+
+        .orange-line {
+            height: 1vw;
+        }
+
+        .fas-fa-user, .btn-icon {
+            justify-content: center;
+        }
+}
+@media (min-width: 769px) {
+    .part-number-one,
+    .part-number-two {
+        width: 100%;
+        height: auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 40px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    .part-number-one {
+        background-color: rgb(226, 226, 226);
+        grid-template-areas: "text image";
+    }
+
+    .part-number-two {
+        background-color: rgb(175, 175, 175);
+        grid-template-areas: "image text";
+    }
+
+    .text-part {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        grid-area: text;
+        align-items: flex-end;
+        max-width: 600px;
+    }
+    .part-number-two .text-part {
+        align-items: flex-start;
+        text-align: left;
+    }
+    .part-number-one .text-part {
+        align-items: center;
+        text-align: auto;
+    }
+
+    .button-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 20px;
+        gap: 15px;
+    }
+
+    .image-block-one,
+    .image-block-two {
+        display: flex;
+        justify-content: center;
+        grid-area: image;
+    }
+
+    .image-part-one,
+    .image-part-two {
+        border-radius: 30px;
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: cover;
+    }
+
+    .text-title {
+        font-family: "Jura", sans-serif;
+        font-weight: bold;
+        font-size: clamp(32px, 4vw, 40px);
+        line-height: 1.2;
+        margin-top: 0;
+    }
+
+    .text {
+        font-family: "Jura", sans-serif;
+        line-height: 1.6;
+        width: 100%;
+    }
+
+    .orange-line {
+        height: 6px;
+        width: 100%;
+    }
+    .fas-fa-user, .btn-icon {
+        justify-content: center;
+    }
+}
+@media (min-width: 1200px) {
+    .fas-fa-user, .btn-icon {
+        justify-content: center;
+    }
+    .about-us {
+        width: 60%;
+    }
+
+    .icons-about-us {
+        gap: 50px;
+    }
+
+    .icon-column {
+        width: 300px;
+    }
+}
+
+.animation-parent-container {
+    position: relative;
+    width: 100%;
+    height: 26rem;
+}
+
+#image-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    max-width: 1440px;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.slider-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+
+.slider-image.active {
+    opacity: 1;
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rent.Sport Booking</title>
+    <link rel="stylesheet" href="confirmbooking.css">
+    <link rel="icon" type="image/x-icon" href="images/logo.ico">
+</head>
+<body>
+  <header>
+    <!-- SVG Home Button -->
+    <a id="homeLink" class="home-button" aria-label="Home">
+        <svg width="24" height="24" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M13.125 32.0833V17.5H21.875V32.0833M4.375 13.125L17.5 2.91666L30.625 13.125V29.1667C30.625 29.9402 30.3177 30.6821 29.7707 31.2291C29.2237 31.776 28.4819 32.0833 27.7083 32.0833H7.29167C6.51812 32.0833 5.77625 31.776 5.22927 31.2291C4.68229 30.6821 4.375 29.9402 4.375 29.1667V13.125Z"
+                  stroke="#F5F5F5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </a>
+    <!-- Rent.Sport Logo -->
+    <div class="logo">
+        <span class="logo-text">Rent.<span class="logo-highlight">Sport</span></span>
+    </div>
+  </header>
+
+<div id="booking-details">
+    <h3 id="court"></h3>
+    <h3 id="date"></h3>
+    <h3 id="time"></h3>
+</div>
+
+    <form class="booking-form">
+        <div class="row">
+            <label for="user-name">First Name:</label>
+            <input type="text" id="user-name" name="user-name" title="First name must only contain letters and be at least 2 characters long." placeholder="Enter your first name.." required>
+
+            <label for="user-lastname">Last Name:</label>
+            <input type="text" id="user-lastname" name="user-lastname" title="Last name must only contain letters and be at least 2 characters long." placeholder="Enter your last name.." required>
+
+            <label for="user-email">Email:</label>
+            <input type="email" id="user-email" name="user-email" placeholder="Enter your email.." required>
+
+            <label for="user-address">Address:</label>
+            <input type="text" id="user-address" name="user-address" placeholder="Enter your address.." required>
+
+            <label for="user-city">Country:</label>
+            <input type="text" id="user-city" name="user-city" placeholder="Enter your country.." required>
+
+            <label for="user-card">Card:</label>
+            <input type="text" id="user-card" name="user-card" title="Card number must be in the format XXXX-XXXX-XXXX-XXXX, where X is a digit." placeholder="XXXX-XXXX-XXXX-XXXX" required>
+
+            <label for="user-mmdd">MM/DD:</label>
+            <input type="text" id="user-mmdd" name="user-mmdd" title="Enter a valid date in MM/DD format." placeholder="MM/DD" required>
+
+            <label for="user-cvv">CVV:</label>
+            <input type="text" id="user-cvv" name="user-cvv" title="CVV must be exactly 3 digits." placeholder="CVV" required>
+        </div>
+
+        <!-- Rent Equipment Checkbox -->
+        <div class="rent-equipment">
+            <label for="rent-equipment-checkbox">I would like to rent equipment:</label>
+            <input type="checkbox" id="rent-equipment-checkbox" name="rent-equipment">
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" id="pay-button">PAY</button>
+
+        <!-- Cancel Button. -->
+        <button class="cancel-button" id="cancel-booking">Cancel</button>
+    </form>
+
+    <script type="module" src="confirmbookingscripts.js"></script>
+    <script type="module" src="backend.js"></script>
+</body>
+</html>

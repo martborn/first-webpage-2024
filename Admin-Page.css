@@ -1,0 +1,118 @@
+/* Reset some basic styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Basic Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: #FFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* Main Container */
+.admin-container {
+    text-align: center;
+    width: 90%;
+    max-width: 1200px;
+}
+
+/* Title Styling */
+.admin-title {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #FFF;
+    padding-bottom: 10px;
+    font-family: "Jura";
+}
+
+/* Content Container */
+.content-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Section Styling */
+.section {
+    background-color: #CCC;
+    padding: 20px;
+    border-radius: 15px;
+    flex: 1;
+    min-width: 280px;
+    max-width: 500px;
+}
+
+/* Section Title */
+.section-title {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    background-color: rgb(255, 255, 255);
+    color: black;
+    padding: 10px;
+    border-radius: 20px;
+    font-family: "Jura";
+}
+
+/* Button Styling */
+.admin-button {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 1.05rem;
+    color: #000;
+    background-color: rgb(255, 255, 255);
+    border: 2px solid #CCC;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    font-family: "Jura";
+    border: 1px solid;
+    border-color: black;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+}
+
+.admin-button:hover {
+    background-color: #DDD;
+    color: #000;
+}
+
+.admin-button:active {
+    background-color: #b5b5b5;
+    color: #000;
+}
+
+/* Right Section Content */
+#right-section p {
+    color: #333;
+    font-size: 1.05rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .content-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .admin-title {
+        font-size: 1.5rem;
+    }
+
+    .admin-button {
+        width: 100%;
+    }
+}
+
+.text-in-notion{
+    font-family: "Jura";
+    font-size: 20em
+}
